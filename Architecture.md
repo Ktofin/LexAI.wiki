@@ -31,10 +31,10 @@ MVP разделён на React-интерфейс, Flask API и Python-моду
 | POST | /api/auth/login | Войти в систему. |
 | POST | /api/auth/logout | Завершить сессию. |
 | GET | /api/documents | Получить список доступных пользователю документов. |
-| GET | /api/document/<filename> | Получить структуру выбранного документа. |
+| GET | `/api/document/<filename>` | Получить структуру выбранного документа. |
 | POST | /api/upload | Загрузить и разобрать документ. |
-| POST | /api/document/<filename>/analyze-risks | Запустить ИИ-аудит документа. |
-| GET | /api/export/<filename> | Скачать структурированные JSON-данные. |
+| POST | `/api/document/<filename>/analyze-risks` | Запустить ИИ-аудит документа. |
+| GET | ``/api/export/<filename>`` | Скачать структурированные JSON-данные. |
 
 Доступ к документным маршрутам требует аутентификации. Сервер ограничивает доступ каталогом пользователя и проверяет имя файла перед чтением.
 
